@@ -1,6 +1,6 @@
 cask "pushary" do
-  version "0.1.163"
-  sha256 "e11d1e08af96c2d1bef2539bda3587c919af207202e2b981c0fdf8876a23b85b"
+  version "0.1.164"
+  sha256 "cf2e7f620cde2a250c432fdc82f4fd007315bb68a1ba18295f04e14d68a519cc"
 
   url "https://github.com/Pushary/pushary-mac/releases/download/v#{version}/Pushary.dmg"
   name "Pushary"
