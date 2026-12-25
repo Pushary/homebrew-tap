@@ -1,10 +1,10 @@
 cask "pushary" do
-  version "0.1.177"
-  sha256 "b69f0d8aef50234652a17f6bd198292680a8b298c4341c6e3d1acc12ece7d158"
+  version "0.1.178"
+  sha256 "78b003ff0853b87ba1c9f834ff26657cda0762e8be517409ad0f370fcb28ec8e"
 
   url "https://github.com/Pushary/pushary-mac/releases/download/v#{version}/Pushary.dmg"
   name "Pushary"
-  desc "Approvals and notifications for AI coding agents, in the notch"
+  desc "Approvals and notifications for AI agents, in the notch"
   homepage "https://pushary.com/"
 
   livecheck do
